@@ -1,1 +1,1 @@
-How to use the different components of (Newgrounds.io)[https://newgrounds.io] for your kaboom game
+How to use the different components of [Newgrounds.io](https://newgrounds.io) for your Kaboom game
